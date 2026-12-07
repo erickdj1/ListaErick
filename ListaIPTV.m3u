@@ -9,4 +9,5 @@ http://eurovision.myddns.me/live/beabea/beabea/518695.m3u8
 http://eurovision.myddns.me/live/beabea/beabea/518693.m3u8
 #EXTINF:-1 group-title="Sky",Sky Cinema Stories
 http://eurovision.myddns.me/live/beabea/beabea/518285.m3u8
-
+#EXTINF:-1 group-title="Sky",Sky Atlantic
+http://eurovision.myddns.me/live/beabea/beabea/505043.m3u8
