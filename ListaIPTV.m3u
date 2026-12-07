@@ -1,9 +1,9 @@
 #EXTM3U
-#EXTINF:-1 group-title="Canali",Sky Uno
+#EXTINF:-1 group-title="Sky",Sky Uno
 http://eurovision.myddns.me/live/beabea/beabea/505048.m3u8
-#EXTINF:-1 group-title="Canali",Sky Cinema Uno
+#EXTINF:-1 group-title="Sky",Sky Cinema Uno
 http://eurovision.myddns.me/live/beabea/beabea/518288.m3u8
-#EXTINF:-1 group-title="Canali",Sky Arte
+#EXTINF:-1 group-title="Sky",Sky Arte
 http://eurovision.myddns.me/live/beabea/beabea/518695.m3u8
-#EXTINF:-1 group-title="Canali",Sky Documentaries
+#EXTINF:-1 group-title="Sky",Sky Documentaries
 http://eurovision.myddns.me/live/beabea/beabea/518693.m3u8
