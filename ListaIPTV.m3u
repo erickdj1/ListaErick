@@ -797,6 +797,8 @@ http://primark.mywire.org:26650/live/UmpZzi003/GXpGJ9BLD3/224673.m3u8
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8
 #EXTINF:-1 group-title="Italia",Sky Arte
 http://eurovision.myddns.me/live/beabea/beabea/518695.m3u8
+#EXTINF:-1 group-title="Italia" tvg-id="SkyCinemaAction.it@SD",Sky Cinema Action
+http://primark.mywire.org:26650/live/UmpZzi003/GXpGJ9BLD3/77231.m3u8
 #EXTINF:-1 group-title="Italia",Sky Atlantic
 http://eurovision.myddns.me/live/beabea/beabea/505043.m3u8
 #EXTINF:-1 group-title="Italia" tvg-id="SkyCinemaAction.it@SD",Sky Cinema Action
