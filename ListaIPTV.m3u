@@ -791,6 +791,8 @@ https://jmp2.uk/plu-63eb57d6c111bc0008fe2658.m3u8
 https://ixmediasrl-seriallycrime-1-it.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Italia" tvg-id="",Settimo Cielo
 https://jmp2.uk/plu-6245d3792792150007e20634.m3u8
+#EXTINF:-1 group-title="Italia" tvg-id="SkyAdventure.it@SD",Sky Adventure
+http://primark.mywire.org:26650/live/UmpZzi003/GXpGJ9BLD3/224673.m3u8
 #EXTINF:-1 group-title="Italia" tvg-id="SkyArte.it@HD",Sky Arte (1080p)
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8
 #EXTINF:-1 group-title="Italia",Sky Arte
