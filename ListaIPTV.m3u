@@ -817,6 +817,8 @@ http://liberato17.zapto.org/live/RBERtz102/z10R@B122/167460.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://109.169.87.42:8080/stream/10/index.m3u8
 #EXTINF:-1 group-title="Italia" tvg-id="SkyCinemaFamily.it@SD",Sky Cinema Family
+http://primark.mywire.org:26650/live/UmpZzi003/GXpGJ9BLD3/77226.m3u8
+#EXTINF:-1 group-title="Italia" tvg-id="SkyCinemaFamily.it@SD",Sky Cinema Family
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://109.169.87.42:8080/stream/22/index.m3u8
 #EXTINF:-1 group-title="Italia",Sky Cinema Stories
