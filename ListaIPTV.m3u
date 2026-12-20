@@ -152,6 +152,8 @@ https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8
 https://router.xdevel.com/video0s975363-69/stream/playlist.m3u8
 #EXTINF:-1 group-title="Italia" tvg-id="",D Television (Antenna 10) (480p)
 https://ssh101.bozztv.com/ssh101/dtelevision/playlist.m3u8
+#EXTINF:-1 group-title="Italia" tvg-id="DAZN1.it@SD",DAZN 1 Live
+http://primark.mywire.org:26650/live/UmpZzi003/GXpGJ9BLD3/205659.m3u8
 #EXTINF:-1 group-title="Italia" tvg-id="DeAKids.it@SD",DeA Kids
 http://185.227.34.104/stream/113/index.m3u8
 #EXTINF:-1 group-title="Italia" tvg-id="DeejayTV.it@SD",Deejay TV (1080p)
@@ -805,6 +807,8 @@ http://109.169.87.42:8080/stream/18/index.m3u8
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
 #EXTINF:-1 group-title="Italia" tvg-id="SkyCinemaDrama.it@SD",Sky Cinema Drama (1080p)
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
+#EXTINF:-1 group-title="Italia" tvg-id="SkyCinemaDue.it@SD",Sky Cinema Due
+http://liberato17.zapto.org/live/RBERtz102/z10R@B122/167460.m3u8
 #EXTINF:-1 group-title="Italia" tvg-id="SkyCinemaDue.it@SD",Sky Cinema Due
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://109.169.87.42:8080/stream/10/index.m3u8
